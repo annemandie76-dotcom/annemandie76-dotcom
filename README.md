@@ -1,16 +1,15 @@
-## Hi there 👋
+# Amanda Anne Adams
 
-<!--
-**annemandie76-dotcom/annemandie76-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer expanding into AI engineering.
+I build across the stack and I'm currently wiring intelligence into real products.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+**Currently building:** A weather app powered by the OpenAI API
+
+**Stack:** JavaScript · TypeScript · Python · React · Next.js · HTML/CSS
+
+**What I do:** End-to-end web development — from UI to backend — now with AI on top.
+
+
+📬 annemandie76@gmail.com
